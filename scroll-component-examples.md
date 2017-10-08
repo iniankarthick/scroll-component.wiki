@@ -55,7 +55,8 @@ export default class ContentViewLayout extends React.Component {
 	
 	render() {
 
-		 let contentViewClassNames =  "zohohc_asap_ls_helpercontainer "+(this.props.contentViewClass || '');
+		 let contentViewClassNames =  "helpercontainer "+(this.props.contentViewClass || '');
+
 		 contentViewClassNames += " "+(this.state.stickyClass || '');
 
 		 return (<ScrollComponent classNames={contentViewClassNames}
