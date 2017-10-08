@@ -2,6 +2,8 @@ Welcome to the scroll-component wiki!
 
 It will helpful for react-users
 
+It support only for who needs to handle div scrolling
+
 It has viewPort support -- helps find the tags in viewport when scrolling the box. If it in viewport the the callback will be fired. 
 viewPort = { selectors : [".video_box"],  callback : ()=>{}  }
 
