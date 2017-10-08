@@ -44,6 +44,10 @@ export default class ContentViewLayout extends React.Component {
             }         
 	}
 	
+        onscrollEnd(tag){
+		console.log(tag, "onscrollEnd");
+	}
+	
 	onscrollHeaderSticky(distance, towards, scrollTag){
 		
 		if( towards == "Forward"){
