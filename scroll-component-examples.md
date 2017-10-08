@@ -62,8 +62,8 @@ export default class ContentViewLayout extends React.Component {
 		 return (<ScrollComponent classNames={contentViewClassNames}
 		 
 		 reaches={ {
-			 	distances : ["106"],
-			 	callback : this.onscrollSticky
+			 	distances : ["100"],
+			 	callback : this.onscrollHeaderSticky
 		 }}
 		 
 		 viewPort = {{
